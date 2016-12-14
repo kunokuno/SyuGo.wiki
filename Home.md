@@ -7,8 +7,8 @@ Welcome to the SyuGo wiki!<br>
 ###開発環境
 AndroidStudio
 ###開発言語とAPI
-java
-openGL
+java<br>
+openG_L
 ###ライブラリ(ライセンス)
 -特に使用してない
 ###ファイル構成
